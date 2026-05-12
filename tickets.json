@@ -1,0 +1,28 @@
+[
+    {
+        "id": 101,
+        "name": "Komali",
+        "department": "Laboratory",
+        "category": "Network",
+        "urgency": "High",
+        "status": "Open"
+    },
+
+    {
+        "id": 102,
+        "name": "Ashok",
+        "department": "Billing",
+        "category": "Printer",
+        "urgency": "Medium",
+        "status": "Resolved"
+    },
+
+    {
+        "id": 103,
+        "name": "Anitha",
+        "department": "Reception",
+        "category": "Software",
+        "urgency": "Critical",
+        "status": "In Progress"
+    }
+]

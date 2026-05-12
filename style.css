@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    min-height:100vh;
+    padding:20px;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:20px;
+    margin-bottom:25px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+}
+
+header h1{
+    color:#38bdf8;
+    margin-bottom:5px;
+}
+
+header p{
+    color:#cbd5e1;
+}
+
+header button{
+    padding:14px 22px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(45deg,#06b6d4,#2563eb);
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+header button:hover{
+    transform:scale(1.05);
+}
+
+/* CONTAINER */
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:rgba(255,255,255,0.08);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h2{
+    color:#facc15;
+    margin-bottom:20px;
+}
+
+/* GRID */
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+/* INPUTS */
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    margin-top:15px;
+    background:#e2e8f0;
+    color:#111827;
+    font-size:15px;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+/* RADIO */
+
+.radio-group{
+    margin-top:20px;
+}
+
+.radio-group h3{
+    margin-bottom:15px;
+}
+
+.radio-group label{
+    margin-right:20px;
+}
+
+/* BUTTONS */
+
+.btn-group{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.btn{
+    flex:1;
+    min-width:150px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.submit-btn{
+    background:linear-gradient(45deg,#22c55e,#15803d);
+}
+
+.reset-btn{
+    background:linear-gradient(45deg,#ef4444,#b91c1c);
+}
+
+.track-btn{
+    background:linear-gradient(45deg,#f59e0b,#d97706);
+}
+
+.export-btn{
+    background:linear-gradient(45deg,#8b5cf6,#7c3aed);
+}
+
+.clear-btn{
+    background:linear-gradient(45deg,#dc2626,#7f1d1d);
+}
+
+/* MESSAGE */
+
+#confirmation{
+    margin-top:20px;
+    padding:15px;
+    border-radius:12px;
+    background:rgba(255,255,255,0.1);
+}
+
+/* POPUP */
+
+.popup{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+    top:0;
+    left:0;
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+.popup-content{
+    width:350px;
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.popup-content h2{
+    margin-bottom:20px;
+}
+
+.popup-content button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+#loginMessage{
+    margin-top:15px;
+    color:#f87171;
+}
+
+/* ADMIN */
+
+#admin-view{
+    display:none;
+}
+
+.admin-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.logout-btn{
+    padding:12px 18px;
+    border:none;
+    border-radius:12px;
+    background:#ef4444;
+    color:white;
+    cursor:pointer;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+thead{
+    background:#0ea5e9;
+}
+
+th,
+td{
+    padding:15px;
+    text-align:center;
+}
+
+tbody tr{
+    background:rgba(255,255,255,0.08);
+}
+
+tbody tr:nth-child(even){
+    background:rgba(255,255,255,0.12);
+}
+
+tbody tr:hover{
+    background:rgba(14,165,233,0.3);
+}

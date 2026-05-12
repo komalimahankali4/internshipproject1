@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hospital IT Support Portal</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div>
+        <h1>🏥 Hospital IT Support Portal</h1>
+        <p>Smart Internal Ticket Management System</p>
+    </div>
+
+    <button id="toggleView">
+        🔒 Admin Login
+    </button>
+
+</header>
+
+<!-- STAFF VIEW -->
+
+<section id="staff-view">
+
+<div class="container">
+
+<h2>📩 Submit Support Ticket</h2>
+
+<div class="form-grid">
+
+<input type="text"
+id="name"
+placeholder="Enter Your Name">
+
+<input type="email"
+id="email"
+placeholder="Enter Email Address">
+
+<select id="department">
+
+<option value="">Select Department</option>
+
+<option>Emergency</option>
+<option>Reception</option>
+<option>Laboratory</option>
+<option>Billing</option>
+<option>Pharmacy</option>
+
+</select>
+
+<select id="category">
+
+<option value="">Select Category</option>
+
+<option>Hardware</option>
+<option>Software</option>
+<option>Network</option>
+<option>Printer</option>
+<option>Email</option>
+<option>Access</option>
+
+</select>
+
+</div>
+
+<!-- PRIORITY -->
+
+<div class="radio-group">
+
+<h3>⚡ Select Priority</h3>
+
+<label>
+<input type="radio"
+name="urgency"
+value="Low">
+Low
+</label>
+
+<label>
+<input type="radio"
+name="urgency"
+value="Medium">
+Medium
+</label>
+
+<label>
+<input type="radio"
+name="urgency"
+value="High">
+High
+</label>
+
+<label>
+<input type="radio"
+name="urgency"
+value="Critical">
+Critical
+</label>
+
+</div>
+
+<textarea id="description"
+placeholder="Describe your issue in detail..."></textarea>
+
+<select id="status">
+
+<option>Open</option>
+<option>In Progress</option>
+<option>Resolved</option>
+
+</select>
+
+<!-- BUTTONS -->
+
+<div class="btn-group">
+
+<button id="submitTicket"
+class="btn submit-btn">
+
+Submit Ticket
+
+</button>
+
+<button id="resetForm"
+class="btn reset-btn">
+
+Reset Form
+
+</button>
+
+<button id="trackBtn"
+class="btn track-btn">
+
+Track Tickets
+
+</button>
+
+<button id="exportBtn"
+class="btn export-btn">
+
+Export Report
+
+</button>
+
+<button id="clearStorage"
+class="btn clear-btn">
+
+Delete All
+
+</button>
+
+</div>
+
+<p id="confirmation"></p>
+
+</div>
+
+</section>
+
+<!-- LOGIN POPUP -->
+
+<div id="loginPopup"
+class="popup">
+
+<div class="popup-content">
+
+<h2>🔒 Admin Login</h2>
+
+<input type="password"
+id="adminPassword"
+placeholder="Enter Password">
+
+<button id="loginBtn">
+
+Login
+
+</button>
+
+<p id="loginMessage"></p>
+
+</div>
+
+</div>
+
+<!-- ADMIN VIEW -->
+
+<section id="admin-view">
+
+<div class="container">
+
+<div class="admin-top">
+
+<h2>🛠 Admin Dashboard</h2>
+
+<button id="logoutBtn"
+class="logout-btn">
+
+Logout
+
+</button>
+
+</div>
+
+<input type="text"
+id="searchBox"
+placeholder="🔍 Search Tickets">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Name</th>
+<th>Department</th>
+<th>Category</th>
+<th>Priority</th>
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="ticketTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
